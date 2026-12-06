@@ -7,51 +7,52 @@
 menu:
   - name: home
     url: ""
-    icon: # default use taichi icon, you can use a hexadecimal representation of fontawesome or icon_font, like 'f0c1'
+    icon: false # default use taichi icon, you can use a hexadecimal representation of fontawesome or icon_font, like 'f0c1'
   - name: archives
     url: "archives"
-    icon:
+    icon: false
   - name: about
     url: "about"
-    icon:
+    icon: false
   - name: friend
     url: "friend"
-    icon:
+    icon: false
 
 # friend links
 friends:
   shuffle: false  # whether to shuffle the friend links
 
 mainSections: ["post"]
-# 年，月，日及时间的格式化样式
+# Формат отображения года, месяца, дня и времени.
 # Format style for year,month,date & time
 yearFormat: "2006"
 monthFormat: "2006-01"
 dateFormat: "2006-01-02"
 timeFormat: "2006-01-02 15:04:05"
 
-author: D-Sketon
+author: pn1001010
 email: xxx@example.com
-description: "少女祈祷中..."
-# subtitle: "少女祈祷中..."
+description: "永田カビ"
+# subtitle: "永田カビ"
 subtitle:
   typing:
-    enable: false
+    enable: true
     strings:
+      - "永田カビ • Nagata Kabi"
+      - "今日も生き延びた"
+      - "Just trying to survive today."
       # - Sentence 1
       # - Sentence 2
-      # - Sentence 3
-      # - Sentence 4
-    typeSpeed: 100              # 打字速度（毫秒/字符） 
-    backSpeed: 50               # 删除速度（毫秒/字符）
-    backDelay: 2000             # 打完一句话后，等待时间
-    startDelay: 300             # 页面加载后，等待时间
-    loop: true                  # 是否循环播放
-    shuffle: true              # 是否随机输出句子
-    showCursor: true            # 是否显示闪烁的字符
-    cursorChar: "|"             # 字符
-    smartBackspace: false       # 智能退格，只删除不同的部分
-  text: "少女祈祷中..."        # 当 typing.enable = false 时使用
+    typeSpeed: 100              # Скорость печати (миллисекунд на один символ). 
+    backSpeed: 50               # Скорость стирания текста (миллисекунд на один символ).
+    backDelay: 2000             # Время ожидания после того, как фраза напечатана целиком.
+    startDelay: 300             # Время ожидания после загрузки страницы перед началом печати.
+    loop: true                  # Зациклить ли воспроизведение фраз по кругу (true — да).
+    shuffle: true               # Выводить ли фразы в случайном порядке.
+    showCursor: true            # Показывать ли мигающий курсор в конце строки.
+    cursorChar: "|"             # Символ самого курсора (по умолчанию вертикальная черта "|").
+    smartBackspace: false       # «Умное» стирание: удаляет только различающуюся часть двух соседних фраз, оставляя одинаковое начало.
+  text: "永田カビ"        # Этот статичный текст используется, когда анимация печати выключена (typing.enable = false). 
 
 banner: "images/banner.webp"
 # You can also write it in the form of the following url
@@ -106,14 +107,14 @@ copyright:
 #   All website licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a></div>
 
 footer:
-  since: 2020 # 2020-current year
-  powered: true
+  since: 2026 # 2020-current year
+  powered: false
   count: true
   busuanzi: true
   icon:
-    url: "../images/taichi.png" # this path is relative to the css/main.css, so it needs to go up one level to reach the images folder
+    url: "../images/nerd.png" # this path is relative to the css/main.css, so it needs to go up one level to reach the images folder
     rotate: true
-    mask: true # whether to use the images as a mask
+    mask: false # whether to use the images as a mask
 
 # Sidebar
 # sidebar: right # deprecated, use sidebar.position instead
@@ -132,7 +133,7 @@ social:
   # facebook: https://www.facebook.com/yourname
   # instagram: https://www.instagram.com/yourname
   # linkedin: https://www.linkedin.com/in/yourname
-  # pinterest: https://www.pinterest.com/yourname
+  # pinterest: https://www.pinterest.com/yournameЗациклить ли воспроизведение фраз по кругу (true — да).
   # youtube: https://www.youtube.com/channel/yourname
   # vimeo: https://vimeo.com/yourname
   # flickr: https://www.flickr.com/photos/yourname
@@ -210,14 +211,14 @@ layout:
   max_width: 1350px # the max width of the main content area
 
 triangle_badge:
-  enable: false
+  enable: true
   icon: github # same as the icon in the social config
-  link: https://github.com/D-Sketon/hugo-theme-reimu
+  link: https://github.com/pony1001010
 
 anchor_icon: # default use '#' icon, you can use a hexadecimal representation of fontawesome or icon_font, like 'f0c1', you can also use false to hide anchor icon
 
 reimu_cursor:
-  enable: true
+  enable: false
   cursor:
     default: ../images/cursor/reimu-cursor-default.png  # this path is relative to the css/main.css, so it needs to go up one level to reach the images folder
     pointer: ../images/cursor/reimu-cursor-pointer.png
@@ -499,12 +500,12 @@ algolia_search:
 preloader:
   enable: true
   text: 
-    zh-CN: 少女祈祷中...
-    zh-TW: 少女祈禱中...
+    zh-CN: 永田カビ...
+    zh-TW: 永田カビ...
     en: Loading...
-    ja: 少女祈祷中...
-    pt-BR: Carregando...
-  icon: # default use inline svg for fast speed, you can use a image url, like '/images/taichi.png'
+    ja: 永田カビ...
+    pt-BR: 永田カビ...
+  icon: "/images/icon.png" # default use inline svg for fast speed, you can use a image url, like '/images/taichi.png'
   rotate: true # whether to rotate the icon
 
 # see https://github.com/D-Sketon/aos.js
@@ -581,9 +582,9 @@ top:
   enable: true
   position: right # left or right
   icon:
-    url: "../images/taichi.png" # this path is relative to the css/main.css, so it needs to go up one level to reach the images folder
+    url: "../images/icon.png" # this path is relative to the css/main.css, so it needs to go up one level to reach the images folder
     rotate: true
-    mask: true # whether to use the images as a mask
+    mask: false # whether to use the images as a mask
 
 # whether to display the notification when the article is outdated
 outdate:
@@ -616,9 +617,9 @@ sponsor:
     ja: コーヒーを買ってください
     pt-BR: Compre-me um café
   icon:
-    url: "../images/taichi.png" # this path is relative to the css/main.css, so it needs to go up one level to reach the images folder
+    url: "../images/nerd.png" # this path is relative to the css/main.css, so it needs to go up one level to reach the images folder
     rotate: true
-    mask: true # whether to use the images as a mask
+    mask: false # whether to use the images as a mask
   qr:
     # - name: 支付宝
     #   src: "sponsor/alipay.jpg"
@@ -747,24 +748,24 @@ material_theme:
 
 internal_theme:
   light:
-    --red-0: '#ff0000'
-    --red-1: '#ff5252'
-    --red-2: '#ff7c7c'
-    --red-3: '#ffafaf'
-    --red-4: '#ffd0d0'
-    --red-5: '#ffecec'
-    --red-5-5: '#fff3f3'
-    --red-6: '#fff7f7'
-    --color-red-6-shadow: 'rgba(255, 78, 78, 0.6)'
-    --color-red-3-shadow: 'rgba(255, 78, 78, 0.3)'
+    --red-0: '#d81b60'
+    --red-1: '#ff4081'
+    --red-2: '#ff79b0'
+    --red-3: '#ffadc9'
+    --red-4: '#ffd6e5'
+    --red-5: '#fff0f5'
+    --red-5-5: '#fff5f8'
+    --red-6: '#fff9fb'
+    --color-red-6-shadow: 'rgba(255, 64, 129, 0.6)'
+    --color-red-3-shadow: 'rgba(255, 64, 129, 0.3)'
 
     --highlight-nav: "#f5f5f5"
     --highlight-scrollbar: "#d6d6d6"
     --highlight-background: "#fdfdfd"
-    --highlight-selection: "#e9e9e988"
+    --highlight-selection: "#ffd6e588"
     --highlight-foreground: "#24292e"
     --highlight-comment: "#7d7d7d"
-    --highlight-red: "#d73a49"
+    --highlight-red: "#d81b60"
     --highlight-orange: "#e36209"
     --highlight-green: "#22863a"
     --highlight-aqua: "#005cc5"
@@ -775,18 +776,24 @@ internal_theme:
     --highlight-addition: "#22863a"
     --highlight-addition-bg: "#f0fff4"
   dark:
-    --red-4: 'rgba(255, 208, 208, 0.5)'
-    --red-5: 'rgba(255,228,228,0.15)'
-    --red-5-5: 'rgba(255,236,236,0.05)'
-    --red-6: 'rgba(255, 243, 243, 0.2)'
+    --red-0: '#ff4081'
+    --red-1: '#ff6090'
+    --red-2: '#ff80ab'
+    --red-3: '#ffadc9'
+    --red-4: 'rgba(255, 128, 171, 0.5)'
+    --red-5: 'rgba(255, 64, 129, 0.15)'
+    --red-5-5: 'rgba(255, 64, 129, 0.05)'
+    --red-6: 'rgba(255, 128, 171, 0.2)'
+    --color-red-6-shadow: 'rgba(255, 64, 129, 0.6)'
+    --color-red-3-shadow: 'rgba(255, 64, 129, 0.3)'
 
     --highlight-nav: "#222830"
     --highlight-scrollbar: "#454d59"
     --highlight-background: "#1e2027"
-    --highlight-selection: "#51515155"
+    --highlight-selection: "#ff408133"
     --highlight-foreground: "#c9d1d9"
     --highlight-comment: "#8b949e"
-    --highlight-red: "#ff7b72"
+    --highlight-red: "#ff79b0"
     --highlight-orange: "#ffa657"
     --highlight-green: "#7ee787"
     --highlight-aqua: "#a5d6ff"

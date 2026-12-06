@@ -1,7 +1,7 @@
 baseURL = 'https://github.io'
 languageCode = 'en'
 defaultContentLanguage = 'en'
-title = 'Мой сайт'
+title = '0x4A'
 theme = 'reimu'
 
 [markup.highlight]
