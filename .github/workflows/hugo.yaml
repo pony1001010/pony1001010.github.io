@@ -17,7 +17,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      HUGO_VERSION: 0.145.0
+      HUGO_VERSION: 0.167.0
       GH_HOST: https://github.com
     steps:
       - name: Install Hugo CLI

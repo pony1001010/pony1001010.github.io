@@ -1,4 +1,9 @@
 baseURL = 'https://github.io'
-languageCode = 'ru-ru'
-title = 'deadsimple74'
-theme = 'hugo-dead-simple'
+languageCode = 'en'
+defaultContentLanguage = 'en'
+title = 'Мой сайт'
+theme = 'reimu'
+
+[markup.highlight]
+  guessSyntax = true
+  noClasses = false
