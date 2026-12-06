@@ -1,0 +1,4 @@
+baseURL = 'https://github.io'
+languageCode = 'ru-ru'
+title = 'deadsimple74'
+theme = 'hugo-dead-simple'
